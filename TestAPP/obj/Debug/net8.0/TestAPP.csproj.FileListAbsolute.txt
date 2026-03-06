@@ -1,0 +1,4 @@
+E:\Project C#\TestAPP\TestAPP\obj\Debug\net8.0\TestAPP.GeneratedMSBuildEditorConfig.editorconfig
+E:\Project C#\TestAPP\TestAPP\obj\Debug\net8.0\TestAPP.AssemblyInfoInputs.cache
+E:\Project C#\TestAPP\TestAPP\obj\Debug\net8.0\TestAPP.AssemblyInfo.cs
+E:\Project C#\TestAPP\TestAPP\obj\Debug\net8.0\TestAPP.csproj.CoreCompileInputs.cache

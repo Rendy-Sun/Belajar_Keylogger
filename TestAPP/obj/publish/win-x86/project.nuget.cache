@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "PtSQAKOoMC8=",
+  "success": true,
+  "projectFilePath": "E:\\Project C#\\TestAPP\\TestAPP\\TestAPP.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\rendy\\.nuget\\packages\\microsoft.net.illink.tasks\\8.0.22\\microsoft.net.illink.tasks.8.0.22.nupkg.sha512",
+    "C:\\Users\\rendy\\.nuget\\packages\\selenium.webdriver\\4.40.0\\selenium.webdriver.4.40.0.nupkg.sha512",
+    "C:\\Users\\rendy\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x86\\8.0.22\\microsoft.netcore.app.runtime.win-x86.8.0.22.nupkg.sha512",
+    "C:\\Users\\rendy\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x86\\8.0.22\\microsoft.windowsdesktop.app.runtime.win-x86.8.0.22.nupkg.sha512",
+    "C:\\Users\\rendy\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x86\\8.0.22\\microsoft.aspnetcore.app.runtime.win-x86.8.0.22.nupkg.sha512"
+  ],
+  "logs": []
+}

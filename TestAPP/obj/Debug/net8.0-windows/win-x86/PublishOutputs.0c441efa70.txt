@@ -1,0 +1,8 @@
+E:\TestAPP.pdb
+E:\D3DCompiler_47_cor3.dll
+E:\PenImc_cor3.dll
+E:\PresentationNative_cor3.dll
+E:\vcruntime140_cor3.dll
+E:\wpfgfx_cor3.dll
+E:\selenium-manager.exe
+E:\TestAPP.exe

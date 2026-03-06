@@ -1,0 +1,3 @@
+tailscale funnel 8080
+Lokasi server : cd /d D:\folder
+python -m upload server 8080
